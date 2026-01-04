@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="PidanTools.Unity.Spline.Runtime.csproj" />
+  <Project Path="PidanTools.Unity.Eases.RunTime.csproj" />
+  <Project Path="PidanTools.Unity.Eases.Editor.csproj" />
+  <Project Path="PidanTools.Unity.Spline.Editor.csproj" />
+</Solution>
